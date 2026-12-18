@@ -12,7 +12,8 @@ Every number here comes from a saved result file, a run log, or a Kaggle submiss
 
 | Item | Result |
 |---|---|
-| **Final result (provisional, before code review)** | **Rank 46 / 309 teams, final score 0.61085** ([organizers' table](https://www.kaggle.com/competitions/hyperspectral-object-detection-challenge-2026/discussion/743830)) |
+| **Final rank on Kaggle** | **45 / 309 teams** ([Kaggle screenshot](results/final_rank/kaggle_final_rank.jpeg)) |
+| Provisional result (27 Sep, before code review) | Rank 46 / 309 teams, final score 0.61085 ([organizers' table](https://www.kaggle.com/competitions/hyperspectral-object-detection-challenge-2026/discussion/743830)) |
 | Phase 1 score (frozen, all 1,000 test images) | 0.60486 (the Plan D file from 17 Sep); 104th of 300 in Phase 1 |
 | Phase 2 score (1,000 ranking images) | 0.61683 |
 | 1st place / 10th place final score | 0.68624 / 0.67721 |
@@ -29,7 +30,7 @@ Every number here comes from a saved result file, a run log, or a Kaggle submiss
 
 ## Final result vs the top 10
 
-Provisional ranking posted by the organizers on 27 Sep ([discussion 743830](https://www.kaggle.com/competitions/hyperspectral-object-detection-challenge-2026/discussion/743830)), not yet code-reviewed. Final = 0.5 x Phase 1 + 0.5 x Phase 2. My rank: **46 / 309 teams**. (309 teams entered; only the 68 that submitted in both phases received a rank, so the other 241 are unranked.)
+Provisional ranking posted by the organizers on 27 Sep ([discussion 743830](https://www.kaggle.com/competitions/hyperspectral-object-detection-challenge-2026/discussion/743830)), not yet code-reviewed. Final = 0.5 x Phase 1 + 0.5 x Phase 2. My provisional rank: **46 / 309 teams**. My final rank on Kaggle: **45 / 309 teams** ([screenshot](results/final_rank/kaggle_final_rank.jpeg)). The table below is the provisional one. (309 teams entered; only the 68 that submitted in both phases received a rank, so the other 241 are unranked.)
 
 | Rank | Team | Phase 1 | Phase 2 | Final |
 |---:|---|---:|---:|---:|
@@ -47,7 +48,7 @@ Provisional ranking posted by the organizers on 27 Sep ([discussion 743830](http
 
 - My ranking-set score (0.617) was a little higher than my best test-image score (0.608). The top teams rose more, from about 0.666 to about 0.69, so the gap grew slightly in Phase 2.
 - The organizers did not say which of my five Phase 2 files gave the 0.61683.
-- The final ranking is due by 3 Oct 2026, 08:00 UTC, after the top 15 are code-reviewed.
+- The final ranking moved me from 46 to 45. The screenshot shows only the rank, so the scores here stay the provisional ones.
 
 ## What is in this repo
 
@@ -61,9 +62,9 @@ Provisional ranking posted by the organizers on 27 Sep ([discussion 743830](http
 | [docs/6-compute-kaggle-vastai.md](docs/6-compute-kaggle-vastai.md) | Kaggle notebooks, the Colab attempt, the three vast.ai boxes, costs and setup |
 | [docs/7-problems-and-mistakes.md](docs/7-problems-and-mistakes.md) | Wrong decisions and technical problems, with what they cost |
 | [docs/8-timeline.md](docs/8-timeline.md) | Day by day |
-| [notes/](notes/) | Photos of my handwritten study notes (18 Sep) |
+| [notes/](notes/) | Photos of my handwritten study notes (18 Sep) and my [typed research notes](notes/research/) |
 | [results/](results/) | Raw evidence: ledgers, evaluation JSON files, Cascade R-CNN logs, final retrain settings and per-round logs, submission snapshot |
-| [plan/](plan/) | The machine-readable experiment registry and configuration matrix |
+| [plan/](plan/) | The machine-readable experiment registry and configuration matrix, plus the [written plans](plan/execution/) |
 | [code/](code/) | Training runner, experiment modules, Kaggle notebooks, vast.ai scripts, tests |
 
 Not included: competition data, model weights, prediction CSV files and chat logs.

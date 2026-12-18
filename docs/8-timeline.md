@@ -43,3 +43,4 @@ Times are UTC where known.
 | 27 Sep, after 09:17 | Organizers posted the provisional final ranking ([743830](https://www.kaggle.com/competitions/hyperspectral-object-detection-challenge-2026/discussion/743830)): Phase 2 0.61683, final **0.61085, rank 46 / 309 teams**. 1st 0.68624, 10th 0.67721 |
 | 30 Sep 08:00 (scheduled) | Code packages due from the provisional top 15 (not required at rank 46) |
 | 3 Oct 08:00 at the latest (scheduled) | Final ranking after code review |
+| 18 Oct (date of the screenshot file) | Kaggle shows my final rank: **45 / 309 teams** ([screenshot](../results/final_rank/kaggle_final_rank.jpeg)) |

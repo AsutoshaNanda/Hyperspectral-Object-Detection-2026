@@ -1,0 +1,10 @@
+{
+  "processed_images": 2000,
+  "no_detection_ids": [],
+  "predictions_total": 511520,
+  "tta": "T1 normal+hflip, hard-NMS iou 0.65",
+  "conf": 0.001,
+  "max_det": 300,
+  "imgsz": 1024,
+  "per_image_max": 300
+}

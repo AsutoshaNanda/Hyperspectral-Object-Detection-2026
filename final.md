@@ -148,7 +148,7 @@ I tried 90 experiments. The full list is in [docs/4-every-experiment-tried.md](d
 
 | Result | Value | Source |
 |---|---|---|
-| Final rank | **45 / 309 teams** | My Kaggle profile after the final ranking (screenshot, not in this repo) |
+| Final rank | **45 / 309 teams** | [Screenshot of my Kaggle profile](results/final_rank/kaggle_final_rank.jpeg) after the final ranking |
 | Provisional rank | 46 / 309 teams | Organizers' table, [discussion 743830](https://www.kaggle.com/competitions/hyperspectral-object-detection-challenge-2026/discussion/743830) |
 | Final score | 0.61085 | Same table |
 | Phase 1 / Phase 2 score | 0.60486 (104th of 300 in Phase 1) / 0.61683 | Same table |

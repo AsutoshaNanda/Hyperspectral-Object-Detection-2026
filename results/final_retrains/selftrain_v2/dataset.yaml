@@ -1,0 +1,24 @@
+path: /workspace/tmp_selftrain_v2/dataset
+train: images/train
+val: images/val
+test: images/test
+channels: 16
+names:
+  0: apple
+  1: apple_plastic
+  2: badminton
+  3: banana
+  4: banana_plastic
+  5: car
+  6: car_toy
+  7: charger_head
+  8: e-bike
+  9: egg
+  10: egg_plastic
+  11: egg_wood
+  12: orange
+  13: orange_plastic
+  14: people
+  15: rubik
+  16: stone_block
+  17: table_tennis

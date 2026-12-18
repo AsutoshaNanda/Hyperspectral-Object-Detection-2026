@@ -1,0 +1,19 @@
+{
+  "processed_images": 1000,
+  "no_detection_ids": [
+    "1994",
+    "2151",
+    "2267",
+    "3104",
+    "4258",
+    "4482",
+    "576"
+  ],
+  "prediction_confidence": 0.05,
+  "prediction_max_det": 100,
+  "tta": false,
+  "predictions_total": 7185,
+  "predictions_per_image_min": 1,
+  "predictions_per_image_median": 4.0,
+  "predictions_per_image_max": 81
+}
