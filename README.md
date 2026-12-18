@@ -67,7 +67,7 @@ Provisional ranking posted by the organizers on 27 Sep ([discussion 743830](http
 | [plan/](plan/) | The machine-readable experiment registry and configuration matrix, plus the [written plans](plan/execution/) |
 | [code/](code/) | Training runner, experiment modules, Kaggle notebooks, vast.ai scripts, tests |
 
-Not included: competition data, model weights, prediction CSV files and chat logs.
+Not included: competition data, model weights, prediction CSV files and chat logs. The only exception is the 2 small [pseudo-label files](code/vastai_phase2/pseudo_labels/) that the self-training runs need.
 
 ## The main models in one table
 
